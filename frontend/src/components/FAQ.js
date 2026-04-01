@@ -5,8 +5,17 @@ import {
   AccordionContent,
 } from "@/components/ui/accordion";
 
-export default function FAQ({ items }) {
-  if (!items || items.length === 0) return null;
+const faqItems = [
+  { id: "1", question: "Como funciona a metodologia Advanse IA?", answer: "A Advanse IA e uma metodologia completa que ensina voce a criar imagens de estudio profissionais usando inteligencia artificial. Voce aprendera desde os fundamentos ate tecnicas avancadas de geracao, edicao e pos-producao de imagens com qualidade de estudio." },
+  { id: "2", question: "Preciso de equipamento caro para comecar?", answer: "Nao! Um dos grandes diferenciais da Advanse IA e justamente eliminar a necessidade de equipamentos caros. Tudo que voce precisa e um computador com acesso a internet. Nos ensinamos como usar ferramentas de IA para criar resultados que rivalizam com estudios profissionais." },
+  { id: "3", question: "Quanto tempo leva para ver resultados?", answer: "Ja nas primeiras aulas voce sera capaz de gerar suas primeiras imagens de alta qualidade. Ao final do modulo 2, voce tera dominio suficiente para criar imagens de nivel profissional consistentemente." },
+  { id: "4", question: "Para quem e indicado o curso?", answer: "O curso e ideal para fotografos que querem expandir seu portfolio, profissionais de marketing, criadores de conteudo, designers e qualquer pessoa interessada em criar imagens profissionais com IA." },
+  { id: "5", question: "Tenho acesso vitalicio ao conteudo?", answer: "Sim! Ao se inscrever, voce recebe acesso vitalicio a todo o conteudo do curso, incluindo futuras atualizacoes e novos modulos que adicionarmos." },
+  { id: "6", question: "Existe suporte durante o curso?", answer: "Sim, oferecemos suporte completo atraves de nossa comunidade exclusiva, alem de sessoes de mentoria em grupo semanais durante os primeiros 3 meses apos a inscricao." },
+];
+
+export default function FAQ() {
+  const items = faqItems;
 
   return (
     <section
