@@ -4,7 +4,7 @@ import { ArrowRight, Check, Zap } from "lucide-react";
 
 const LOGO_URL = "https://customer-assets.emergentagent.com/job_ai-photo-builder-2/artifacts/lpxdoe9g_Logo%20Fundo%20Transparente.png";
 
-const CHECKOUT_URL = "#";
+const CHECKOUT_URL = "https://checkout.pagtrust.com.br/ck0b915526?funnel=fn7a46599f";
 
 const offerFeatures = [
   "Acesso vitalicio a todos os 6 modulos",
