@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import InteractiveSlider from "@/components/InteractiveSlider";
 import Curriculum from "@/components/Curriculum";
+import OfferCard from "@/components/OfferCard";
 import Gallery from "@/components/Gallery";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
@@ -40,6 +41,7 @@ const LandingPage = () => {
       <HeroSection />
       <InteractiveSlider />
       <Curriculum modules={curriculumData} />
+      <OfferCard />
       <Gallery />
       <FAQ items={faqData} />
       <Footer />
