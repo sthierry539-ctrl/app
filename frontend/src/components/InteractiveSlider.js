@@ -1,7 +1,7 @@
 import { useState, useRef, useCallback } from "react";
 
-const BEFORE_IMG = "https://static.prod-images.emergentagent.com/jobs/db1991f2-4272-42fb-8359-9b1347550866/images/140b1995e548d2eab15d7d9b101211ac71a37a15c33bcdb3db02acae46e76ffe.png";
-const AFTER_IMG = "https://static.prod-images.emergentagent.com/jobs/db1991f2-4272-42fb-8359-9b1347550866/images/a7adb0d5d87f6ab09399dfaaf8a6f829d452e4b26a3a255ab8a856a72b0e9cf1.png";
+const BEFORE_IMG = "https://customer-assets.emergentagent.com/job_ai-photo-builder-2/artifacts/1e5svdll_Ultra-photorealistic%2C_8K_resolution_202603300900.png";
+const AFTER_IMG = "https://customer-assets.emergentagent.com/job_ai-photo-builder-2/artifacts/7ot8pf2z_Ultra-photorealistic%2C_12K_resolution._202603300937.png";
 
 export default function InteractiveSlider() {
   const [sliderPos, setSliderPos] = useState(50);
