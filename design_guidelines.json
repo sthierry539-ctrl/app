@@ -1,0 +1,176 @@
+{
+  "project_context": {
+    "brand_name": "Advanse IA",
+    "domain": "AI Studio Image Creation Methodology",
+    "target_audience": "Photographers, marketers, and creators seeking high-end studio quality AI generation",
+    "theme": "DARK",
+    "archetype": "Archetype 7 (Electric & Neon) combined with Archetype 5 (Jewel & Luxury) - Sophisticated Cyber-Premium",
+    "language": "pt-BR"
+  },
+  "color_palette": {
+    "background": "#000000",
+    "surface": "#0A0A0A",
+    "surface_elevated": "#111111",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "border_active": "rgba(0, 255, 0, 0.3)",
+    "primary": "#00FF00",
+    "primary_hover": "#33FF33",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "text_on_primary": "#000000",
+    "error": "#FF3B30",
+    "success": "#00FF00"
+  },
+  "typography": {
+    "fonts": {
+      "headings": "Outfit",
+      "body": "Manrope",
+      "mono": "JetBrains Mono"
+    },
+    "hierarchy": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl font-light tracking-tighter",
+      "h2": "text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium tracking-tight",
+      "body": "text-base md:text-lg leading-relaxed",
+      "overline": "text-xs font-mono uppercase tracking-[0.2em] text-[#00FF00]"
+    }
+  },
+  "spacing_and_layout": {
+    "grid_system": "MODE A: THE 'TETRIS' GRID (Asymmetry and Visual Tension)",
+    "section_padding": "py-24 md:py-32 lg:py-40",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "card_padding": "p-8 md:p-12"
+  },
+  "surface_strategies": {
+    "navbar": "Glassmorphism: bg-black/60 backdrop-blur-xl border-b border-white/10",
+    "cards": "Neumorphism & Technical: bg-[#0A0A0A] border border-white/5 hover:border-[#00FF00]/30 transition-colors duration-500",
+    "primary_cta": "Solid primary color bg-[#00FF00] text-black font-semibold hover:bg-[#33FF33] transition-all duration-300 shadow-[0_0_20px_rgba(0,255,0,0.2)] hover:shadow-[0_0_30px_rgba(0,255,0,0.4)] rounded-none",
+    "highlight_card": "The Tracing Beam look: subtle neon green glow mask around the border"
+  },
+  "media_assets": {
+    "logos": [
+      {
+        "url": "https://customer-assets.emergentagent.com/job_ai-photo-builder-2/artifacts/lpxdoe9g_Logo%20Fundo%20Transparente.png",
+        "description": "Advanse IA Transparent Logo",
+        "usage": "Navbar, Footer, anywhere a dark background is present"
+      },
+      {
+        "url": "https://customer-assets.emergentagent.com/job_ai-photo-builder-2/artifacts/dk8t4xe1_logo%20definitiva.png",
+        "description": "Advanse IA Alternative Logo",
+        "usage": "Fallback or solid usage"
+      }
+    ],
+    "hero_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/db1991f2-4272-42fb-8359-9b1347550866/images/35ab7d4845b067e625842221b06b3f23c7942c222415093590a5e9492472178a.png",
+      "description": "Abstract deep black 3D geometric shapes with subtle neon green edge lighting",
+      "usage": "Hero section background with absolute positioning, z-[-1], and a bg-black/40 to bg-black/80 gradient overlay for text readability"
+    },
+    "interactive_preview": {
+      "before": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/db1991f2-4272-42fb-8359-9b1347550866/images/140b1995e548d2eab15d7d9b101211ac71a37a15c33bcdb3db02acae46e76ffe.png",
+        "description": "Amateur raw photo of a person",
+        "usage": "Left side of the image slider (Antes)"
+      },
+      "after": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/db1991f2-4272-42fb-8359-9b1347550866/images/a7adb0d5d87f6ab09399dfaaf8a6f829d452e4b26a3a255ab8a856a72b0e9cf1.png",
+        "description": "Hyper-realistic high-end studio fashion portrait with neon green accents",
+        "usage": "Right side of the image slider (Depois)"
+      }
+    },
+    "carousel_gallery": [
+      {
+        "url": "https://static.prod-images.emergentagent.com/jobs/db1991f2-4272-42fb-8359-9b1347550866/images/82e111ec41de85b1c66ec7b1b037f3942cd1bf127e7b8a920edd9ef611428730.png",
+        "description": "Cinematic product photography with neon green lasers",
+        "usage": "Carousel slide"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1649355422617-df9957b853a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwxfHxoaWdoJTIwZW5kJTIwZGFyayUyMHN0dWRpbyUyMHBvcnRyYWl0JTIwcGhvdG9ncmFwaHl8ZW58MHx8fHwxNzc1MDY1NDI4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Dark studio portrait of a woman",
+        "usage": "Carousel slide"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1544334845-576c8c7bb8ad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwzfHxoaWdoJTIwZW5kJTIwZGFyayUyMHN0dWRpbyUyMHBvcnRyYWl0JTIwcGhvdG9ncmFwaHl8ZW58MHx8fHwxNzc1MDY1NDI4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Fashion portrait in dark studio",
+        "usage": "Carousel slide"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Navigation",
+      "components": [
+        "Logo",
+        "Desktop Links",
+        "Mobile Hamburger",
+        "CTA 'Inscreva-se'"
+      ],
+      "instructions": "Sticky at top with z-50. Must use Glassmorphism (bg-black/60 backdrop-blur-xl). Links in text-white hover:text-[#00FF00]."
+    },
+    {
+      "name": "Hero Section",
+      "components": [
+        "Overline (Nova Era)",
+        "H1 Headline",
+        "Subtitle",
+        "CTA Button",
+        "Countdown Timer"
+      ],
+      "instructions": "Use 'hero_background' as absolute bg with heavy black gradient overlay (bg-black/60). Headline must be massive (Outfit). Countdown timer tracking to April 15, 2026, styled as a sleek glowing monospace display. CTA uses #00FF00."
+    },
+    {
+      "name": "Interactive Preview (Slider)",
+      "components": [
+        "Section Header",
+        "Before/After Image Slider"
+      ],
+      "instructions": "A 'Magia' da Advanse IA. Use a drag slider (like react-compare-slider or custom framer motion layout) overlaying 'before' and 'after' images. Add subtle 'Antes' and 'Depois' badges in monospace."
+    },
+    {
+      "name": "Ementa (Curriculum)",
+      "components": [
+        "Grid Layout",
+        "Module Cards",
+        "Icons"
+      ],
+      "instructions": "Grid Borders approach. 4 to 6 modules. Background #0A0A0A with 1px border-white/5. Hovering over a module card triggers a subtle border color change to primary green. Use lucide-react or phosphor icons with #00FF00 stroke."
+    },
+    {
+      "name": "Gallery Carousel",
+      "components": [
+        "Swiper/Framer Carousel",
+        "Images"
+      ],
+      "instructions": "Display high-end studio outputs from the methodology. Full bleed or wide container. Images should have 0px border radius (sharp, sophisticated) or slightly rounded max 4px. Use 'carousel_gallery' assets."
+    },
+    {
+      "name": "FAQ Accordion",
+      "components": [
+        "Shadcn Accordion",
+        "FAQ Items"
+      ],
+      "instructions": "Dark theme accordion. 1px bottom border border-white/10. Active item text and chevron icon turns #00FF00. Questions: Como funciona?, Preciso de equipamento caro?, etc."
+    },
+    {
+      "name": "Final CTA & Footer",
+      "components": [
+        "H2",
+        "Countdown Timer Repo",
+        "Final Registration Button",
+        "Footer Links"
+      ],
+      "instructions": "High contrast section. Maybe a solid very dark green/black background. Reiterate the April 15 deadline. Simple footer with logo and legal links."
+    }
+  ],
+  "components_and_libraries": {
+    "icons": "lucide-react",
+    "motion": "framer-motion for entrance animations and slider interaction",
+    "ui_library": "shadcn/ui (highly customized to dark/neon theme, specifically Accordion)",
+    "forms": "react-hook-form + zod (if registration is captured on page)"
+  },
+  "technical_rules": {
+    "accessibility": "Ensure text contrast against dark backgrounds. Use aria-labels.",
+    "testing": "All interactive elements must have data-testid. E.g., data-testid='hero-cta-button', data-testid='faq-accordion-item'.",
+    "grids": "Grid children must be direct children. Use gap-8 or gap-12 for breathing room.",
+    "image_handling": "Max height for images on mobile to 80vh to prevent content blocking."
+  }
+}
