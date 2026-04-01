@@ -5,7 +5,7 @@ import { ArrowDown } from "lucide-react";
 
 const HERO_BG = "https://static.prod-images.emergentagent.com/jobs/db1991f2-4272-42fb-8359-9b1347550866/images/35ab7d4845b067e625842221b06b3f23c7942c222415093590a5e9492472178a.png";
 
-export default function HeroSection({ onRegister }) {
+export default function HeroSection() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {

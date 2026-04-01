@@ -34,20 +34,15 @@ const LandingPage = () => {
     fetchData();
   }, [fetchData]);
 
-  const handleRegister = async (data) => {
-    const res = await axios.post(`${API}/register`, data);
-    return res.data;
-  };
-
   return (
     <div data-testid="landing-page" className="min-h-screen bg-black">
       <Navbar />
-      <HeroSection onRegister={handleRegister} />
+      <HeroSection />
       <InteractiveSlider />
       <Curriculum modules={curriculumData} />
       <Gallery />
       <FAQ items={faqData} />
-      <Footer onRegister={handleRegister} />
+      <Footer />
     </div>
   );
 };

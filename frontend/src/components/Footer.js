@@ -1,37 +1,20 @@
-import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import CountdownTimer from "@/components/CountdownTimer";
-import { ArrowRight, Loader2 } from "lucide-react";
+import { ArrowRight, Check, Zap } from "lucide-react";
 
 const LOGO_URL = "https://customer-assets.emergentagent.com/job_ai-photo-builder-2/artifacts/lpxdoe9g_Logo%20Fundo%20Transparente.png";
 
-export default function Footer({ onRegister }) {
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [loading, setLoading] = useState(false);
-  const [success, setSuccess] = useState(false);
-  const [error, setError] = useState("");
+const CHECKOUT_URL = "#";
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    if (!name.trim() || !email.trim()) {
-      setError("Preencha todos os campos.");
-      return;
-    }
-    setLoading(true);
-    setError("");
-    try {
-      await onRegister({ name: name.trim(), email: email.trim() });
-      setSuccess(true);
-      setName("");
-      setEmail("");
-    } catch (err) {
-      setError("Erro ao realizar inscricao. Tente novamente.");
-    } finally {
-      setLoading(false);
-    }
-  };
+const offerFeatures = [
+  "Acesso vitalicio a todos os 6 modulos",
+  "Comunidade exclusiva de alunos",
+  "Sessoes de mentoria em grupo",
+  "Atualizacoes futuras incluidas",
+  "Certificado de conclusao",
+];
 
+export default function Footer() {
   return (
     <>
       {/* Registration CTA Section */}
@@ -59,63 +42,60 @@ export default function Footer({ onRegister }) {
             <CountdownTimer targetDate="2026-04-15T23:59:59" />
           </div>
 
-          {/* Registration form */}
-          {success ? (
-            <div
-              data-testid="registration-success"
-              className="p-8 border border-[#00FF00]/30 bg-[#00FF00]/5"
-            >
-              <p className="font-['Outfit'] text-xl text-[#00FF00] font-medium mb-2">
-                Inscricao realizada!
-              </p>
-              <p className="text-sm text-white/50">
-                Voce recebera mais informacoes no seu email em breve.
-              </p>
+          {/* Offer Card */}
+          <div
+            data-testid="offer-card"
+            className="max-w-md mx-auto border border-[#00FF00]/20 bg-[#0A0A0A] relative overflow-hidden"
+          >
+            {/* Top badge */}
+            <div className="bg-[#00FF00] py-2 px-4 flex items-center justify-center gap-2">
+              <Zap size={14} className="text-black" />
+              <span className="font-['JetBrains_Mono'] text-xs font-bold uppercase tracking-wider text-black">
+                Oferta especial
+              </span>
             </div>
-          ) : (
-            <form
-              onSubmit={handleSubmit}
-              data-testid="registration-form"
-              className="flex flex-col gap-4 max-w-md mx-auto"
-            >
-              <input
-                type="text"
-                placeholder="Seu nome"
-                value={name}
-                onChange={(e) => setName(e.target.value)}
-                data-testid="registration-name-input"
-                className="h-14 px-5 bg-[#0A0A0A] border border-white/10 text-white placeholder-white/30 font-['Manrope'] text-sm focus:outline-none focus:border-[#00FF00]/50 transition-colors"
-              />
-              <input
-                type="email"
-                placeholder="Seu melhor email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                data-testid="registration-email-input"
-                className="h-14 px-5 bg-[#0A0A0A] border border-white/10 text-white placeholder-white/30 font-['Manrope'] text-sm focus:outline-none focus:border-[#00FF00]/50 transition-colors"
-              />
-              {error && (
-                <p data-testid="registration-error" className="text-sm text-red-400 text-left">
-                  {error}
-                </p>
-              )}
-              <Button
-                type="submit"
-                disabled={loading}
-                data-testid="registration-submit-button"
-                className="h-14 bg-[#00FF00] text-black font-semibold hover:bg-[#33FF33] rounded-none text-base tracking-wide shadow-[0_0_20px_rgba(0,255,0,0.2)] hover:shadow-[0_0_30px_rgba(0,255,0,0.4)] transition-all duration-300 flex items-center justify-center gap-2"
-              >
-                {loading ? (
-                  <Loader2 size={18} className="animate-spin" />
-                ) : (
-                  <>
-                    GARANTIR MINHA VAGA
-                    <ArrowRight size={18} />
-                  </>
-                )}
-              </Button>
-            </form>
-          )}
+
+            <div className="p-8 md:p-10">
+              {/* Price */}
+              <div className="mb-8">
+                <p className="font-['Manrope'] text-sm text-white/40 mb-1">Por apenas</p>
+                <div className="flex items-baseline justify-center gap-1">
+                  <span className="font-['Outfit'] text-lg text-white/50">R$</span>
+                  <span data-testid="offer-price" className="font-['Outfit'] text-6xl md:text-7xl font-light tracking-tighter text-white">
+                    29
+                  </span>
+                  <span className="font-['Outfit'] text-2xl text-white/70 self-start mt-3">,90</span>
+                </div>
+                <p className="font-['Manrope'] text-xs text-white/30 mt-2">Pagamento unico. Acesso vitalicio.</p>
+              </div>
+
+              {/* Divider */}
+              <div className="w-full h-px bg-white/10 mb-8" />
+
+              {/* Features list */}
+              <ul className="space-y-4 mb-10 text-left">
+                {offerFeatures.map((feature, i) => (
+                  <li key={i} className="flex items-center gap-3">
+                    <div className="w-5 h-5 rounded-full bg-[#00FF00]/10 flex items-center justify-center flex-shrink-0">
+                      <Check size={12} className="text-[#00FF00]" />
+                    </div>
+                    <span className="font-['Manrope'] text-sm text-white/70">{feature}</span>
+                  </li>
+                ))}
+              </ul>
+
+              {/* CTA Button */}
+              <a href={CHECKOUT_URL} data-testid="offer-checkout-link">
+                <Button
+                  data-testid="offer-cta-button"
+                  className="w-full h-14 bg-[#00FF00] text-black font-semibold hover:bg-[#33FF33] rounded-none text-base tracking-wide shadow-[0_0_20px_rgba(0,255,0,0.2)] hover:shadow-[0_0_30px_rgba(0,255,0,0.4)] transition-all duration-300 animate-pulse-glow flex items-center justify-center gap-2"
+                >
+                  QUERO MINHA VAGA
+                  <ArrowRight size={18} />
+                </Button>
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
