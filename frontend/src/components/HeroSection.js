@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import CountdownTimer from "@/components/CountdownTimer";
 import { ArrowDown } from "lucide-react";
 
-const HERO_BG = "https://static.prod-images.emergentagent.com/jobs/db1991f2-4272-42fb-8359-9b1347550866/images/35ab7d4845b067e625842221b06b3f23c7942c222415093590a5e9492472178a.png";
+const HERO_BG = "https://customer-assets.emergentagent.com/job_ai-photo-builder-2/artifacts/gnlai3og_Crie%20imagens%20de%20estudio%20com%20IA%20A%20metodologia%20Advanse%20IA%20transforma%20qualquer%20pessoa%20em%20um%20profissional%20de%20fotografia%20de%20estudio%20usando%20inteligencia%20artificial.%20Sem%20equipamento%20caro.%20Sem%20estudio%20fis%20%281%29.webp";
 
 export default function HeroSection() {
   const [visible, setVisible] = useState(false);
@@ -15,54 +15,24 @@ export default function HeroSection() {
   return (
     <section
       data-testid="hero-section"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden"
     >
       {/* Background image */}
       <div className="absolute inset-0 z-0">
         <img
           src={HERO_BG}
-          alt=""
-          className="w-full h-full object-cover"
+          alt="Advanse IA - Crie imagens de estudio com IA"
+          className="w-full h-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black" />
       </div>
 
       {/* Scan line effect */}
       <div className="absolute inset-0 z-[1] scan-line pointer-events-none" />
 
-      {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 text-center pt-24 pb-16">
+      {/* Content - CTA + Countdown at bottom */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 text-center mt-auto pb-16 pt-24">
         <div className={`transition-all duration-1000 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-          {/* Overline */}
-          <p
-            data-testid="hero-overline"
-            className="font-['JetBrains_Mono'] text-xs uppercase tracking-[0.3em] text-[#00FF00] mb-8"
-          >
-            // Nova era da fotografia
-          </p>
-
-          {/* Headline */}
-          <h1
-            data-testid="hero-headline"
-            className="font-['Outfit'] text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-light tracking-tighter text-white leading-[0.95] mb-8"
-          >
-            Crie imagens de
-            <br />
-            <span className="font-medium text-glow">
-              estudio com <span className="text-[#00FF00]">IA</span>
-            </span>
-          </h1>
-
-          {/* Subtitle */}
-          <p
-            data-testid="hero-subtitle"
-            className="font-['Manrope'] text-base md:text-lg text-white/60 max-w-2xl mx-auto leading-relaxed mb-12"
-          >
-            A metodologia Advanse IA transforma qualquer pessoa em um profissional
-            de fotografia de estudio usando inteligencia artificial.
-            Sem equipamento caro. Sem estudio fisico.
-          </p>
-
           {/* CTA */}
           <a href="#register">
             <Button
@@ -75,7 +45,7 @@ export default function HeroSection() {
         </div>
 
         {/* Countdown */}
-        <div className={`mt-16 transition-all duration-1000 delay-500 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+        <div className={`mt-12 transition-all duration-1000 delay-500 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <p className="font-['JetBrains_Mono'] text-xs uppercase tracking-[0.2em] text-white/40 mb-6">
             Inscricoes encerram em
           </p>
@@ -83,7 +53,7 @@ export default function HeroSection() {
         </div>
 
         {/* Scroll indicator */}
-        <div className={`mt-16 transition-all duration-1000 delay-700 ${visible ? 'opacity-100' : 'opacity-0'}`}>
+        <div className={`mt-12 transition-all duration-1000 delay-700 ${visible ? 'opacity-100' : 'opacity-0'}`}>
           <a href="#preview" className="inline-flex flex-col items-center gap-2 text-white/30 hover:text-[#00FF00] transition-colors">
             <span className="text-xs font-['JetBrains_Mono'] tracking-wider">EXPLORAR</span>
             <ArrowDown size={16} className="animate-bounce" />
