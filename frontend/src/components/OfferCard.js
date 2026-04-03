@@ -5,11 +5,11 @@ import { ArrowRight, Check, Zap } from "lucide-react";
 const CHECKOUT_URL = "https://checkout.pagtrust.com.br/ck0b915526?funnel=fn7a46599f";
 
 const offerFeatures = [
-  "Acesso vitalicio a todos os 6 modulos",
+  "Acesso vitalício a todos os 6 módulos",
   "Comunidade exclusiva de alunos",
-  "Sessoes de mentoria em grupo",
-  "Atualizacoes futuras incluidas",
-  "Certificado de conclusao",
+  "Sessões de mentoria em grupo",
+  "Atualizações futuras incluídas",
+  "Certificado de conclusão",
 ];
 
 export default function OfferCard() {

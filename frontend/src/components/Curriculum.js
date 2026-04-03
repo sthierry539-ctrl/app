@@ -15,7 +15,7 @@ const modules = [
   { id: "3", number: "03", title: "Retrato e Moda com IA", description: "Crie retratos e fotos de moda com qualidade editorial, dominando poses, expressoes e estilos visuais unicos.", icon: "Camera" },
   { id: "4", number: "04", title: "Fotografia de Produto", description: "Aprenda a gerar imagens de produtos com acabamento comercial, fundos limpos e composicoes que vendem.", icon: "Package" },
   { id: "5", number: "05", title: "Pos-Producao Avancada", description: "Tecnicas de refinamento, upscaling, correcao de cor e ajustes finais para resultados impecaveis.", icon: "Wand2" },
-  { id: "6", number: "06", title: "Portfolio e Monetizacao", description: "Construa seu portfolio profissional e aprenda estrategias para monetizar suas habilidades no mercado.", icon: "TrendingUp" },
+  { id: "6", number: "06", title: "Portfólio e Monetizacao", description: "Construa seu portfolio profissional e aprenda estrategias para monetizar suas habilidades no mercado.", icon: "TrendingUp" },
 ];
 
 export default function Curriculum() {

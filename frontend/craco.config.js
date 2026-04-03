@@ -8,7 +8,7 @@ const isDevServer = process.env.NODE_ENV !== "production";
 
 // Environment variable overrides
 const config = {
-  enableHealthCheck: process.env.ENABLE_HEALTH_CHECK === "true",
+  enableHealthCheck: pfrontend/pluginsrocess.env.ENABLE_HEALTH_CHECK === "true",
 };
 
 // Conditionally load health check modules only if enabled
